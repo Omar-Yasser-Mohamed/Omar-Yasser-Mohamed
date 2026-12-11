@@ -51,23 +51,17 @@ class SoftwareEngineer {
 }
 ```
 
-<table width="100%">
-  <tr>
-    <td valign="middle" align="left">
-      <ul>
-        <li>🔭 Currently working on <b>Flutter Mobile Applications</b></li>
-        <li>🌱 Learning <b>Design Patterns, System Design & Node.js Backend</b></li>
-        <li>💬 Ask me about <b>Flutter, Dart, Clean Architecture & Mobile Development</b></li>
-        <li>📫 Reach me at <b>omary4576@gmail.com</b></li>
-        <li>⚡ Fun fact: <b>I turn coffee into scalable apps</b> ☕➡️📱</li>
-      </ul>
-    </td>
-    <td width="150">&nbsp;</td>
-    <td valign="middle" align="right">
-      <img alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
-    </td>
-  </tr>
-</table>
+<img align="right" alt="Coding" width="320" src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif">
+
+<ul>
+  <li>🔭 Currently working on <b>Flutter Mobile Applications</b></li>
+  <li>🌱 Learning <b>Design Patterns, System Design & Node.js Backend</b></li>
+  <li>💬 Ask me about <b>Flutter, Dart, Clean Architecture & Mobile Development</b></li>
+  <li>📫 Reach me at <b>omary4576@gmail.com</b></li>
+  <li>⚡ Fun fact: <b>I turn coffee into scalable apps</b> ☕➡️📱</li>
+</ul>
+
+<br clear="right"/>
 
 ---
 
